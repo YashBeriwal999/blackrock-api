@@ -1,0 +1,3002 @@
+[
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "15000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "31000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "58000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "72000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "1000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "17000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "83000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "28000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "85000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "31000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "45000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "48000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "45000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "12000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "30000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "94000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "17000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "86000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "32000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "38000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "6000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "61000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "63000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "15000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "70000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "27000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "51000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "92000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "10000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "41000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "66000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "75000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "74000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "86000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "36000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "55000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "60000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "4000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "75000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "86000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "63000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "4000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "82000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "87000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "11000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "89000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "12000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "22000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "16000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "24000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "40000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "15000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "45000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "36000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "78000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "65000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "70000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "11000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "87000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "5000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "18000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "15000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "76000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "31000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "44000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "8000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "32000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "62000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "36000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "88000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "30000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "4000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "59000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "79000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "71000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "16000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "14000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "58000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "92000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "47000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "94000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "18000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "49000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "40000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "96000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "35000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "53000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "14000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "31000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "63000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "55000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "60000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "55000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "66000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "65000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "54000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "78000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "73000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "7000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "95000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "54000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "75000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "89000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "39000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "32000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "10000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "91000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "36000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "7000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "37000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "37000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "52000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "89000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "80000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "67000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "54000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "96000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "18000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "47000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "72000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "31000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "93000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "77000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "4000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "76000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "92000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "4000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "17000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "20000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "81000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "51000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "53000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "60000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "89000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "81000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "22000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "31000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "51000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "55000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "27000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "67000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "3000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "22000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "94000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "8000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "4000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "92000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "75000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "21000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "1000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "28000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "41000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "63000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "55000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "94000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "42000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "40000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "68000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "45000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "25000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "39000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "80000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "70000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "52000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "45000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "81000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "9000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "59000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "55000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "3000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "97000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "1000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "20000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "12000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "36000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "12000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "42000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "47000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "32000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "5000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "18000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "59000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "34000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "61000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "4000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "22000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "52000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "76000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "18000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "49000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "5000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "73000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "18000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "90000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "92000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "23000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "1000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "94000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "43000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "36000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "56000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "24000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "86000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "19000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "28000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "41000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "19000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "63000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "98000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "26000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "38000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "57000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "87000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "36000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "77000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "50000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "9000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "13000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "19000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "93000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "82000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "53000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "54000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "42000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "10000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "93000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "95000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "10000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "9000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "60000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "30000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "42000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "11000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "96000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "50000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "32000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "79000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "31000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "9000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "24000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "38000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "83000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "72000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "17000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "50000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "39000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "60000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "7000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "5000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "69000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "17000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "95000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "21000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "48000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "95000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "89000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "1000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "48000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "42000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "5000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "17000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "42000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "6000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "6000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "17000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "73000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "64000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "0",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "89000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "21000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "12000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "31000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "46000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "68000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "16000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "29000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "26000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "8000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ioo Gryffindor fund",
+    "Investory Type": "fund manager",
+    "Investor Country": "Singapore",
+    "Investor Date Added": "2000-07-06",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "45000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Infrastructure",
+    "Commitment Amount": "63000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "44000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "20000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Hedge Funds",
+    "Commitment Amount": "84000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "55000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "68000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "20000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Debt",
+    "Commitment Amount": "57000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Ibx Skywalker ltd",
+    "Investory Type": "asset manager",
+    "Investor Country": "United States",
+    "Investor Date Added": "1997-07-21",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "37000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Mjd Jedi fund",
+    "Investory Type": "bank",
+    "Investor Country": "China",
+    "Investor Date Added": "2010-06-08",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Natural Resources",
+    "Commitment Amount": "13000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Real Estate",
+    "Commitment Amount": "37000000",
+    "Commitment Currency": "GBP"
+  },
+  {
+    "Investor Name": "Cza Weasley fund",
+    "Investory Type": "wealth manager",
+    "Investor Country": "United Kingdom",
+    "Investor Date Added": "2002-05-29",
+    "Investor Last Updated": "2024-02-21",
+    "Commitment Asset Class": "Private Equity",
+    "Commitment Amount": "34000000",
+    "Commitment Currency": "GBP"
+  }
+]
